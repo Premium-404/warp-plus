@@ -99,19 +99,19 @@
         {
             "tag": "TEHRAN",
             "type": "wireguard",
-            "server": "188.114.99.131",
-            "server_port": 864,
+            "server": "188.114.98.228",
+            "server_port": 988,
             "local_address": [
                 "172.16.0.2/32",
                 "2606:4700:110:8735:bb29:91bc:1c82:aa73/128"
             ],
-            "private_key": "eBr8FMmTMv+l7AWBvfNx5DZ+u6QccTvNzQGvW+e5ykE=",
+            "private_key": "0FFxB71wjtZlSLiBWkQjNFV8gyw567tpX+jh/zA5H08=",
             "peer_public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
             "mtu": 1300,
             "reserved": [
-                9,
-                207,
-                169
+                7,
+                150,
+                211
             ],
             "detour": "direct",
             "workers": 2
@@ -119,19 +119,19 @@
         {
             "tag": "BERLIN",
             "type": "wireguard",
-            "server": "188.114.97.173",
-            "server_port": 1014,
+            "server": "188.114.97.14",
+            "server_port": 3476,
             "local_address": [
                 "172.16.0.2/32",
                 "2606:4700:110:8735:bb29:91bc:1c82:aa73/128"
             ],
-            "private_key": "gJ39C5ejZ6xoB1kYNJh3fBgJSGHRYGF1qiiV4ajgl0o=",
+            "private_key": "8JqdrFSKPOFZBxYXseP+t+O4pjXIKIjsNDT7FSG1clA=",
             "peer_public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
             "mtu": 1300,
             "reserved": [
-                66,
-                48,
-                158
+                162,
+                180,
+                10
             ],
             "detour": "TEHRAN",
             "workers": 2
